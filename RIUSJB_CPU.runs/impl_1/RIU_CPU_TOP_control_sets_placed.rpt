@@ -1,0 +1,120 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Mon Jun 22 20:45:13 2026
+| Host         : ZED running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file RIU_CPU_TOP_control_sets_placed.rpt
+| Design       : RIU_CPU_TOP
+| Device       : xc7a100t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    42 |
+|    Minimum number of control sets                        |    42 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    32 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    42 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |     1 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     1 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    39 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               4 |            1 |
+| No           | No                    | Yes                    |              20 |            7 |
+| No           | Yes                   | No                     |              20 |            5 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |            1268 |          562 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------------+-------------------------------------------------+-----------------------+------------------+----------------+--------------+
+|     Clock Signal     |                  Enable Signal                  |    Set/Reset Signal   | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------------+-------------------------------------------------+-----------------------+------------------+----------------+--------------+
+|  u_display/clk_fresh |                                                 | BT_IBUF[0]            |                2 |              3 |         1.50 |
+|  clk_100M_IBUF_BUFG  |                                                 |                       |                1 |              4 |         4.00 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/cpu_en                               | BT_IBUF[0]            |                4 |              9 |         2.25 |
+|  clk_100M_IBUF_BUFG  |                                                 | BT_IBUF[0]            |                5 |             17 |         3.40 |
+|  clk_100M_IBUF_BUFG  |                                                 | filter_cnt[0]_i_1_n_0 |                5 |             20 |         4.00 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/key_stable_reg[0]                    | BT_IBUF[0]            |               16 |             32 |         2.00 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2][0]                     | BT_IBUF[0]            |               12 |             32 |         2.67 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/FSM_onehot_current_state_reg[4]_2[0] | BT_IBUF[0]            |               14 |             32 |         2.29 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_0[0]                   | BT_IBUF[0]            |               13 |             32 |         2.46 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_1[0]                   | BT_IBUF[0]            |               10 |             32 |         3.20 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/FSM_onehot_current_state_reg[7]_0[0] | BT_IBUF[0]            |               13 |             32 |         2.46 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/E[0]                                 | BT_IBUF[0]            |               13 |             32 |         2.46 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_5[0]                   | BT_IBUF[0]            |                9 |             32 |         3.56 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_28[0]                  | BT_IBUF[0]            |               17 |             32 |         1.88 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_16[0]                  | BT_IBUF[0]            |               21 |             32 |         1.52 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_3[0]                   | BT_IBUF[0]            |                9 |             32 |         3.56 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_4[0]                   | BT_IBUF[0]            |               15 |             32 |         2.13 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_7[0]                   | BT_IBUF[0]            |               12 |             32 |         2.67 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_11[0]                  | BT_IBUF[0]            |               15 |             32 |         2.13 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_19[0]                  | BT_IBUF[0]            |               18 |             32 |         1.78 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_9[0]                   | BT_IBUF[0]            |               20 |             32 |         1.60 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_2[0]                   | BT_IBUF[0]            |               18 |             32 |         1.78 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_20[0]                  | BT_IBUF[0]            |               11 |             32 |         2.91 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_24[0]                  | BT_IBUF[0]            |               16 |             32 |         2.00 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_25[0]                  | BT_IBUF[0]            |               12 |             32 |         2.67 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_23[0]                  | BT_IBUF[0]            |               14 |             32 |         2.29 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_27[0]                  | BT_IBUF[0]            |               13 |             32 |         2.46 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_17[0]                  | BT_IBUF[0]            |               21 |             32 |         1.52 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_14[0]                  | BT_IBUF[0]            |               13 |             32 |         2.46 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_8[0]                   | BT_IBUF[0]            |               19 |             32 |         1.68 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_13[0]                  | BT_IBUF[0]            |               14 |             32 |         2.29 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_18[0]                  | BT_IBUF[0]            |               13 |             32 |         2.46 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_12[0]                  | BT_IBUF[0]            |               14 |             32 |         2.29 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_22[0]                  | BT_IBUF[0]            |               11 |             32 |         2.91 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_26[0]                  | BT_IBUF[0]            |               10 |             32 |         3.20 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_21[0]                  | BT_IBUF[0]            |               12 |             32 |         2.67 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_15[0]                  | BT_IBUF[0]            |               19 |             32 |         1.68 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_6[0]                   | BT_IBUF[0]            |               13 |             32 |         2.46 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/rd_buf_reg[2]_10[0]                  | BT_IBUF[0]            |               20 |             32 |         1.60 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/ir_buf0                              | BT_IBUF[0]            |               19 |             35 |         1.84 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/FSM_onehot_current_state_reg[6]_0[0] | BT_IBUF[0]            |               19 |             64 |         3.37 |
+|  clk_100M_IBUF_BUFG  | u_cpu/u_CU/FSM_onehot_current_state_reg[4]_1[0] | BT_IBUF[0]            |               30 |             72 |         2.40 |
++----------------------+-------------------------------------------------+-----------------------+------------------+----------------+--------------+
+
+

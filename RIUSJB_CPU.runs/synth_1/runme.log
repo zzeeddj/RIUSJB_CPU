@@ -1,0 +1,399 @@
+
+*** Running vivado
+    with args -log RIU_CPU_TOP.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source RIU_CPU_TOP.tcl
+
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Mon Jun 22 20:43:47 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source RIU_CPU_TOP.tcl -notrace
+Command: synth_design -top RIU_CPU_TOP -part xc7a100tcsg324-2L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-2L
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 69044
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1201.559 ; gain = 493.664
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'RIU_CPU_TOP' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/RIU_CPU_TOP.v:2]
+INFO: [Synth 8-6157] synthesizing module 'RIU_CPU' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/RIU_CPU.v:1]
+INFO: [Synth 8-6157] synthesizing module 'IF' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/IF.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'IF' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/IF.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PC' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/PC.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'PC' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/PC.v:1]
+INFO: [Synth 8-6157] synthesizing module 'BranchAdder' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/BranchAdder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'BranchAdder' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/BranchAdder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ID1' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ID1.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ID1' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ID1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'CU' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/CU.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/CU.v:107]
+INFO: [Synth 8-6155] done synthesizing module 'CU' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/CU.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ID2' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ID2.v:1]
+INFO: [Synth 8-226] default block is never used [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ID2.v:77]
+INFO: [Synth 8-6155] done synthesizing module 'ID2' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ID2.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Regs' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Regs.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Regs' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Regs.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ALU_32bit_new' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ALU_32bit_new.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ALU_32bit_new' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ALU_32bit_new.v:1]
+INFO: [Synth 8-6157] synthesizing module 'DM' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/DM.v:1]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_1' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.runs/synth_1/.Xil/Vivado-52664-ZED/realtime/blk_mem_gen_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_1' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.runs/synth_1/.Xil/Vivado-52664-ZED/realtime/blk_mem_gen_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'DM' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/DM.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MDR' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/MDR.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'MDR' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/MDR.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'RIU_CPU' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/RIU_CPU.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Display' [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Display.v:2]
+INFO: [Synth 8-226] default block is never used [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Display.v:27]
+INFO: [Synth 8-226] default block is never used [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Display.v:42]
+INFO: [Synth 8-226] default block is never used [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Display.v:56]
+INFO: [Synth 8-6155] done synthesizing module 'Display' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Display.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'RIU_CPU_TOP' (0#1) [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/RIU_CPU_TOP.v:2]
+WARNING: [Synth 8-7129] Port addr[31] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[30] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[29] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[28] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[27] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[26] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[25] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[24] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[23] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[22] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[21] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[20] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[19] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[18] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[17] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[16] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[15] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[14] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[13] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[11] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[10] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[9] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[8] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[1] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module DM is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[6] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[5] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[4] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[3] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[2] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[1] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[0] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port state[3] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port state[2] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port state[1] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port state[0] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[6] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[5] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[4] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[3] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[2] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[1] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[0] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BT[7] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BT[6] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BT[5] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BT[4] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BT[3] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BT[2] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[35] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[34] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[33] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[32] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[31] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[30] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[29] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[28] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[27] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[26] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[25] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[24] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[23] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[22] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[21] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[20] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[19] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[18] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[17] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[16] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[15] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[14] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[13] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[12] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[11] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[10] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[9] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[8] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[7] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[6] in module RIU_CPU_TOP is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[0] in module RIU_CPU_TOP is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1317.359 ; gain = 609.465
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1317.359 ; gain = 609.465
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1317.359 ; gain = 609.465
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1317.359 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [e:/vivado project/RIUSJB_CPU/RIUSJB_CPU.gen/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1/blk_mem_gen_1_in_context.xdc] for cell 'u_cpu/u_DM/u_data_memory'
+Finished Parsing XDC File [e:/vivado project/RIUSJB_CPU/RIUSJB_CPU.gen/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1/blk_mem_gen_1_in_context.xdc] for cell 'u_cpu/u_DM/u_data_memory'
+Parsing XDC File [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/constrs_1/new/cpu9.xdc]
+Finished Parsing XDC File [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/constrs_1/new/cpu9.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/constrs_1/new/cpu9.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/RIU_CPU_TOP_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/RIU_CPU_TOP_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1424.977 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1424.977 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'u_cpu/u_DM/u_data_memory' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1426.500 ; gain = 718.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-2L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1426.500 ; gain = 718.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1426.500 ; gain = 718.605
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'CU'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                S_IFETCH |                        000000001 |                             0001
+                S_DECODE |                        000000010 |                             0010
+                   S_BEQ |                        000000100 |                             0110
+                S_BRANCH |                        000001000 |                             0111
+                   S_JAL |                        000010000 |                             1000
+                   S_EXE |                        000100000 |                             0011
+                  S_JALR |                        001000000 |                             1001
+                   S_MEM |                        010000000 |                             0100
+                    S_WB |                        100000000 |                             0101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'CU'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 1426.500 ; gain = 718.605
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   33 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 3     
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 40    
+	                5 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 7     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 12    
+	  65 Input   32 Bit        Muxes := 1     
+	   3 Input   32 Bit        Muxes := 1     
+	   9 Input    9 Bit        Muxes := 1     
+	   2 Input    9 Bit        Muxes := 5     
+	   8 Input    8 Bit        Muxes := 1     
+	   9 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 1     
+	   8 Input    4 Bit        Muxes := 1     
+	   9 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 2     
+	   9 Input    1 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 34    
+	  11 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port instr[6] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[5] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[4] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[3] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[2] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[1] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port instr[0] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port state[3] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port state[2] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port state[1] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port state[0] in module ID2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[6] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[5] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[4] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[3] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[2] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[1] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode[0] in module CU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port BT[7] in module RIU_CPU_TOP is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 1442.820 ; gain = 734.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:23 . Memory (MB): peak = 1529.816 ; gain = 821.922
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 1617.441 ; gain = 909.547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 1617.441 ; gain = 909.547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 1788.160 ; gain = 1080.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 1788.160 ; gain = 1080.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 1788.160 ; gain = 1080.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 1788.160 ; gain = 1080.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 1788.160 ; gain = 1080.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 1788.160 ; gain = 1080.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |blk_mem_gen_1 |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |blk_mem_gen |     1|
+|2     |BUFG        |     1|
+|3     |CARRY4      |    59|
+|4     |LUT1        |     6|
+|5     |LUT2        |    71|
+|6     |LUT3        |   151|
+|7     |LUT4        |    94|
+|8     |LUT5        |   247|
+|9     |LUT6        |   930|
+|10    |MUXF7       |   307|
+|11    |MUXF8       |    64|
+|12    |FDCE        |  1287|
+|13    |FDPE        |     1|
+|14    |FDRE        |    24|
+|15    |IBUF        |     8|
+|16    |OBUF        |    58|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 1788.160 ; gain = 1080.266
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 55 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:24 ; elapsed = 00:00:30 . Memory (MB): peak = 1788.160 ; gain = 971.125
+Synthesis Optimization Complete : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 1788.160 ; gain = 1080.266
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1798.336 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 430 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1802.051 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 3a27ac58
+INFO: [Common 17-83] Releasing license: Synthesis
+51 Infos, 102 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.statsThreshold
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1802.051 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.runs/synth_1/RIU_CPU_TOP.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file RIU_CPU_TOP_utilization_synth.rpt -pb RIU_CPU_TOP_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Jun 22 20:44:31 2026...

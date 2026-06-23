@@ -1,0 +1,1 @@
+--incr --debug typical --relax --mt 2  -L xil_defaultlib -L xpm -L blk_mem_gen_v8_4_11 -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tbcpu xil_defaultlib.tbcpu xil_defaultlib.glbl -log elaborate.log

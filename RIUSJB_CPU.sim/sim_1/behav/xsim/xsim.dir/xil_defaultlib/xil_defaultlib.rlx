@@ -1,0 +1,21 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v,1782131336,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.gen/sources_1/ip/blk_mem_gen_1/sim/blk_mem_gen_1.v,,blk_mem_gen_0,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.gen/sources_1/ip/blk_mem_gen_1/sim/blk_mem_gen_1.v,1782131390,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ALU_32bit_new.v,,blk_mem_gen_1,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.sim/sim_1/behav/xsim/glbl.v,1558713910,verilog,,,,glbl,,,,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sim_1/new/tbcpu.v,1781522268,verilog,,,,,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ALU_32bit_new.v,1782131108,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/CU.v,,ALU_32bit_new,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/BranchAdder.v,1782130998,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/IF.v,,BranchAdder,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/CU.v,1781575581,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/DM.v,,CU,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/DM.v,1782131125,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ID1.v,,DM,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Display.v,1782131160,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/RIU_CPU_TOP.v,,Display,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ID1.v,1782131031,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ID2.v,,ID1,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/ID2.v,1782131066,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/MDR.v,,ID2,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/IF.v,1782130981,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Regs.v,,IF,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/MDR.v,1782131146,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/PC.v,,MDR,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/PC.v,1782130991,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/RIU_CPU.v,,PC,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/RIU_CPU.v,1781579480,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Display.v,,RIU_CPU,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/RIU_CPU_TOP.v,1782130925,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/BranchAdder.v,,RIU_CPU_TOP,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sources_1/new/Regs.v,1782131091,verilog,,E:/vivado project/RIUSJB_CPU/RIUSJB_CPU.srcs/sim_1/new/tbcpu.v,,Regs,,,../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
